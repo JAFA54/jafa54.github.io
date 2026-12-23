@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moon Sweepers Mod Loader Compatibility Guide - BepInEx 6, IL2CPP &amp; Plugin Setup</title>
+<meta name="description" content="Moon Sweepers mod loader compatibility guide for BepInEx 6, IL2CPP metadata, patchers, plugin paths and installation troubleshooting. Simple Windows instructions for non-technical players.">
+<meta name="keywords" content="2026, bepinex, game-guide, game-modding, game-support, il2cpp, mod-compatibility, mod-guide, mod-installation, mod-loader, mod-troubleshooting, mods, moon-base, moon-sweepers, pc-gaming, plugin-loader, steam-game, troubleshooting, unity-il2cpp, windows">
+<meta name="author" content="moon-sweepers-mod-loader-compatibility">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#7c3aed">
+<link rel="canonical" href="https://github.com/JAFA54/moon-sweepers-mod-loader-compatibility">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Moon Sweepers Mod Loader Compatibility Guide">
+<meta property="og:description" content="Moon Sweepers mod loader compatibility guide for BepInEx 6, IL2CPP metadata, patchers, plugin paths and installation troubleshooting.">
+<meta property="og:url" content="https://github.com/JAFA54/moon-sweepers-mod-loader-compatibility/releases">
+<meta property="og:site_name" content="moon-sweepers-mod-loader-compatibility">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Moon Sweepers Mod Loader Compatibility Guide">
+<meta name="twitter:description" content="BepInEx 6, IL2CPP metadata, patchers, plugin paths and installation troubleshooting for Moon Sweepers on Windows.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "moon-sweepers-mod-loader-compatibility",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Windows",
+  "description": "Moon Sweepers mod loader compatibility guide for BepInEx 6, IL2CPP metadata, patchers, plugin paths and installation troubleshooting.",
+  "url": "https://github.com/JAFA54/moon-sweepers-mod-loader-compatibility",
+  "downloadUrl": "https://github.com/JAFA54/moon-sweepers-mod-loader-compatibility/releases",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f6fb; color:#1f2430; font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:1.7;">
+
+<div style="max-width:900px; margin:0 auto; padding:28px 20px 60px 20px;">
+
+  <header style="background:linear-gradient(135deg,#7c3aed 0%,#ec4899 100%); border-radius:22px; padding:42px 30px; box-shadow:0 14px 34px rgba(124,58,237,0.28); text-align:center; color:#ffffff;">
+
+    <h1 style="margin:0 0 16px 0; font-size:2rem; line-height:1.3; font-weight:700; letter-spacing:-0.4px;">🛠️ moon-sweepers-mod-loader-compatibility - Mod Your Game Without the Headaches</h1>
+
+    <p style="margin:0 auto 26px auto; max-width:660px; font-size:1.05rem; color:#f6eefe;">A friendly, plain-English guide to getting mods working in Moon Sweepers on Windows — including the BepInEx 6 setup, IL2CPP details, plugin folders, and fixes for the most common installation errors.</p>
+
+    <a href="https://github.com/JAFA54/moon-sweepers-mod-loader-compatibility/releases" style="display:inline-block; background-color:#16a34a; color:#ffffff; text-decoration:none; font-weight:700; font-size:1.1rem; padding:18px 40px; border-radius:14px; box-shadow:0 8px 22px rgba(0,0,0,0.22); border:2px solid rgba(255,255,255,0.55);">⬇️ Visit the Download Page</a>
+
+    <p style="margin:18px 0 0 0; font-size:0.9rem; color:#f3e8ff;">Free · Windows · Community-maintained</p>
+  </header>
+
+  <section style="background:#ffffff; border-radius:18px; padding:32px 28px; margin-top:26px; box-shadow:0 6px 18px rgba(31,36,48,0.08);">
+    <h2 style="margin:0 0 16px 0; font-size:1.5rem; color:#3b1d8f; font-weight:700;">🎯 What This Guide Is For</h2>
+    <p style="margin:0 0 14px 0;">Moon Sweepers is a Unity-based PC game, and like many Unity titles it uses a modern setup called IL2CPP. That detail matters because it changes which mod loader works, where your mod files belong, and why some mods load perfectly while others silently do nothing.</p>
+    <p style="margin:0 0 14px 0;">This repository collects everything a regular player needs: the correct mod loader version, the folder structure that actually works, how plugin paths are resolved, and a troubleshooting checklist you can follow step by step. You do not need to know how to code. You only need to be able to copy a folder and read a file path.</p>
+    <p style="margin:0;">If you have ever seen a mod description that says "requires BepInEx 6 bleeding edge" and had no idea what that meant, this guide is written for you. Every term is explained in everyday language before you are asked to do anything with it.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:32px 28px; margin-top:26px; box-shadow:0 6px 18px rgba(31,36,48,0.08);">
+    <h2 style="margin:0 0 16px 0; font-size:1.5rem; color:#3b1d8f; font-weight:700;">📥 Download and Setup</h2>
+    <p style="margin:0 0 16px 0; font-weight:600;">Visit this link to download the application.</p>
+    <p style="margin:0 0 16px 0;">The download page hosts the current compatibility pack along with the matching mod loader files. Open the page in your browser, pick the newest item at the top of the list, and save it to a folder you can find again — your Downloads folder is fine, or a dedicated folder on your Desktop such as MoonSweepers.</p>
+    <p style="margin:0 0 22px 0;">Keeping the download in its own folder is a small habit that saves a lot of confusion later, because you will always know exactly which files came from the guide and which files belong to the game itself.</p>
+    <p style="margin:0; text-align:center;">
+      <a href="https://github.com/JAFA54/moon-sweepers-mod-loader-compatibility/releases" style="display:inline-block; background-color:#2563eb; color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05rem; padding:16px 36px; border-radius:14px; box-shadow:0 8px 20px rgba(37,99,235,0.28);">⬇️ Open the Download Page</a>
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:32px 28px; margin-top:26px; box-shadow:0 6px 18px rgba(31,36,48,0.08);">
+    <h2 style="margin:0 0 16px 0; font-size:1.5rem; color:#3b1d8f; font-weight:700;">🚀 Getting Started</h2>
+    <p style="margin:0 0 14px 0;">Before touching any mod, find your game folder. If you installed Moon Sweepers through Steam, open your Steam library, right-click the game, choose Manage, then Browse local files. A File Explorer window will open showing the game's folder. Leave that window open — you will come back to it repeatedly.</p>
+    <p style="margin:0 0 14px 0;">Next, check whether the game is already running. Close Moon Sweepers completely, including any launcher window. Mod loader files cannot be placed while the game is open, because Windows locks the files the game is using.</p>
+    <p style="margin:0 0 14px 0;">Then compare the files you downloaded with the contents of that game folder. The loader's core files sit next to the game's own program file, while mods live in a separate subfolder that the loader creates. Once both places are filled in, launch the game the same way you normally do. On a successful first run, a small console-style window appears briefly and a log folder is created — that log is the single most useful thing to check if something misbehaves.</p>
+    <p style="margin:0;">Always test with one mod first. Add a second only after the first is confirmed working. This makes problems easy to isolate instead of guessing which file in a pile of twenty is responsible.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:32px 28px; margin-top:26px; box-shadow:0 6px 18px rgba(31,36,48,0.08);">
+    <h2 style="margin:0 0 16px 0; font-size:1.5rem; color:#3b1d8f; font-weight:700;">🧩 Mod Loader Basics Explained</h2>
+    <p style="margin:0 0 14px 0;"><strong>BepInEx 6</strong> is the mod loader used here. Think of it as a power strip: it plugs into the game, and then mods plug into it. The version number matters. BepInEx 5 is built for older Unity games using a different scripting backend, while BepInEx 6 is built for IL2CPP titles. Using the wrong one produces no mods and often no error message either.</p>
+    <p style="margin:0 0 14px 0;"><strong>IL2CPP metadata</strong> refers to the extra information the loader needs to understand a game compiled this way. Without it, the loader can still start but cannot translate between the mod's instructions and the game's code. Some loader downloads include this information automatically; others need an extra step. Check the download page notes to see which situation applies to the version you grabbed.</p>
+    <p style="margin:0 0 14px 0;"><strong>Patchers</strong> are tiny helpers that adjust the game as it starts, before any mod loads. They are not mods themselves. A patcher that fails to run will prevent everything that depends on it from working, which is why the log window is worth glancing at even when the game seems fine.</p>
+    <p style="margin:0;"><strong>Plugins</strong> are the actual mods. Each plugin is a single file placed in a specific folder. If a plugin is in the wrong folder, the loader never sees it — which is the most frequent cause of "I installed it but nothing changed."</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:32px 28px; margin-top:26px; box-shadow:0 6px 18px rgba(31,36,48,0.08);">
+    <h2 style="margin:0 0 16px 0; font-size:1.5rem; color:#3b1d8f; font-weight:700;">📁 Plugin Paths and Folder Layout</h2>
+    <p style="margin:0 0 14px 0;">Folder layout is where most confusion happens, so here is the simple version:</p>
+    <ul style="margin:0 0 14px 0; padding-left:22px;">
+      <li style="margin-bottom:8px;">The loader's core files belong in the main game folder, right beside the game's own program file.</li>
+      <li style="margin-bottom:8px;">Configuration files live in a folder named <em>config</em>, created automatically on first launch.</li>
+      <li style="margin-bottom:8px;">Plugins live in a folder named <em>plugins</em>, also created automatically.</li>
+      <li style="margin-bottom:8px;">Logs live in a folder named <em>LogOutput.log</em>'s parent folder and are written every time the game starts.</li>
+    </ul>
+    <p style="margin:0 0 14px 0;">A safe practice is to keep each mod in its own named subfolder inside the plugins folder. Many mods come with a name that clashes with another mod's file, and separate folders keep them from overwriting each other. Subfolders are read automatically, so this costs you nothing.</p>
+    <p style="margin:0;">If you are unsure whether your game folder matches what is described here, compare the folder names exactly. Windows is not case sensitive, but spaces and punctuation in folder names do matter. A folder called "Plugin" is not the same as "plugins" to the loader at runtime.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:32px 28px; margin-top:26px; box-shadow:0 6px 18px rgba(31,36,48,0.08);">
+    <h2 style="margin:0 0 16px 0; font-size:1.5rem; color:#3b1d8f; font-weight:700;">🔧 Troubleshooting Common Problems</h2>
+    <p style="margin:0 0 14px 0;"><strong>The game starts but no mods appear.</strong> Open the log file and search for the mod's name. If it is not mentioned at all, the file is in the wrong place or has the wrong file extension. If it is mentioned with an error, the mod likely targets a different loader version.</p>
+    <p style="margin:0 0 14px 0;"><strong>The game crashes immediately on launch.</strong> Remove every mod, confirm the game starts cleanly, then add mods back one at a time. A single outdated plugin can take down the whole load process.</p>
+    <p style="margin:0 0 14px 0;"><strong>An error about missing IL2CPP or metadata.</strong> You are almost certainly running the wrong loader build. Return to the download page and confirm you have the IL2CPP-compatible release rather than the standard one.</p>
+    <p style="margin:0 0 14px 0;"><strong>Windows blocks the files or warns about them.</strong> This is a common false alarm for community modding tools. Use the file properties dialog to allow the file, then try again. Do not disable broad security settings to work around it.</p>
+    <p style="margin:0;"><strong>Everything worked, then stopped after a game update.</strong> Game updates frequently change internal layouts, and mods built for the previous version can break. Wait for an updated plugin, or revert to the mod version listed as compatible with your current game build.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:32px 28px; margin-top:26px; box-shadow:0 6px 18px rgba(31,36,48,0.08);">
+    <h2 style="margin:0 0 16px 0; font-size:1.5rem; color:#3b1d8f; font-weight:700;">✅ Compatibility Checklist</h2>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:8px;">The game is fully closed before you copy any files.</li>
+      <li style="margin-bottom:8px;">The loader matches the IL2CPP backend of the current game build.</li>
+      <li style="margin-bottom:8px;">Core loader files sit in the main game folder.</li>
+      <li style="margin-bottom:8px;">Plugins are inside the plugins folder, each in its own subfolder.</li>
+      <li style="margin-bottom:8px;">A log file is generated after each launch, and you have read it at least once.</li>
+      <li style="margin-bottom:8px;">Mods were tested one at a time before a full set was installed.</li>
+      <li style="margin-bottom:8px;">A backup copy of the clean game folder is kept somewhere safe.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:32px 28px; margin-top:26px; box-shadow:0 6px 18px rgba(31,36,48,0.08);">
+    <h2 style="margin:0 0 16px 0; font-size:1.5rem; color:#3b1d8f; font-weight:700;">❓ Frequently Asked Questions</h2>
+    <h3 style="margin:18px 0 8px 0; font-size:1.1rem; color:#243b6b;">Do I need to know how to program?</h3>
+    <p style="margin:0 0 12px 0;">No. You need to copy files into folders and read a text log. That is the full skill set.</p>
+    <h3 style="margin:18px 0 8px 0; font-size:1.1rem; color:#243b6b;">Will mods break my save file?</h3>
+    <p style="margin:0 0 12px 0;">Mods that only change settings or visuals usually leave saves untouched. Back up your save folder before a large mod install as a precaution.</p>
+    <h3 style="margin:18px 0 8px 0; font-size:1.1rem; color:#243b6b;">Can I use mods online with other players?</h3>
+    <p style="margin:0 0 12px 0;">Only if every player uses the same mod set. Mixed versions commonly cause mismatches or disconnects.</p>
+    <h3 style="margin:18px 0 8px 0; font-size:1.1rem; color:#243b6b;">How do I remove everything cleanly?</h3>
+    <p style="margin:0;">Delete the added loader files and the plugins, config, and log folders from the game directory. The game then behaves exactly as it did before.</p>
+  </section>
+
+</div>
+
+</body>
+</html>
