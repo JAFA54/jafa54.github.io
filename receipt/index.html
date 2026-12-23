@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <a id="dl" href="/aurecipt.pdf"></a>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('ID') || params.get('TID') || '0000';
+    const link = document.getElementById('dl');
+    link.download = 'CBEbirr_receipt_' + id + '.pdf';
+    link.click();
+  </script>
+</body>
+</html>
